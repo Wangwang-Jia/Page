@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Wangwang Jia (贾旺旺)"
-description              : "PhD student at NUDT working on class-incremental learning and multimodal continual instruction tuning."
+description              : "PhD student at NUDT studying continual learning in multimodal large language models, class-incremental learning, and continual unlearning."
 repository               : "Wangwang-Jia/Page"
 google_scholar_stats_use_cdn : true
 

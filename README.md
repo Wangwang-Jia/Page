@@ -2,11 +2,11 @@
 
 [Academic homepage](https://wangwang-jia.github.io/Page/) · [Public CV](https://wangwang-jia.github.io/Page/assets/cv/Wangwang_Jia_CV.pdf)
 
-I study class-incremental learning and continual instruction tuning for multimodal models at the National University of Defense Technology.
+I study continual learning in multimodal large language models, class-incremental learning, and continual unlearning at the National University of Defense Technology.
 
 ## Updating the site
 
-- Edit [index.html](index.html) for the bio, education, news, research projects, publications and awards. Keep each paper’s ID stable so links from the news section still work.
+- Edit [index.html](index.html) for the bio, education, news, publications and awards. Keep each paper’s ID stable so links from the news section still work.
 - Replace [the public CV](assets/cv/Wangwang_Jia_CV.pdf) and update the date next to the download link. Keep private contact details out of the public PDF.
 - The portrait and university emblems are in [assets/img](assets/img/). Paper figures live in [images](images/).
 - [home.css](assets/css/home.css) controls the layout and themes. [home.js](assets/js/home.js) handles navigation, theme preferences and the figure viewer.

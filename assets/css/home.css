@@ -193,24 +193,13 @@ section { margin-bottom: 48px; }
 .experience-content { flex: 1; display: grid; grid-template-columns: 1fr auto; column-gap: 12px; align-items: baseline; }
 .experience-content h3 { font-size: 15.5px; }
 .experience-content p { grid-column: 1 / -1; }
-.experience-content p, .project-card p, .author { font-size: 14px; color: var(--secondary); margin: 0; }
+.experience-content p, .author { font-size: 14px; color: var(--secondary); margin: 0; }
 .period, time { font-variant-numeric: tabular-nums; white-space: nowrap; }
 .news-list, .awards-list { display: grid; gap: 10px; font-size: 15px; line-height: 1.55; }
 .news-list li, .awards-list li { display: grid; align-items: baseline; gap: 12px; }
 .news-list li { grid-template-columns: 82px 1fr; }
 .awards-list li { grid-template-columns: 20px 1fr auto; }
 .awards-list .icon, #running .icon { color: var(--accent); }
-.project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-.project-card {
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: 14px;
-  padding: 18px 20px;
-}
-.project-card h3 { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
-.project-card .icon { color: var(--secondary); font-size: 18px; }
-.project-card:hover { transform: translateY(-3px); border-color: var(--border); box-shadow: 0 10px 26px var(--shadow); }
-.project-card:hover h3 { color: var(--link); }
 
 /* Publications */
 .contributions { margin: -5px 0 18px; }
@@ -287,7 +276,6 @@ footer { margin-top: 42px; padding-top: 22px; border-top: 1px solid var(--line);
   .experience-item { gap: 12px; }
   .institution-logo { width: 42px; height: 42px; }
   .news-list li { grid-template-columns: 68px 1fr; gap: 8px; }
-  .project-grid { grid-template-columns: 1fr; }
   .links { gap: 6px; }
   .links:has(a:nth-of-type(3)) { display: grid; grid-template-columns: repeat(3, max-content); }
   .links:has(a:nth-of-type(3)) .venue-badge { grid-column: 1 / -1; justify-self: start; }
@@ -307,5 +295,5 @@ footer { margin-top: 42px; padding-top: 22px; border-top: 1px solid var(--line);
   .avatar { width: 90px; }
   .content { padding: 0; }
   section { margin-bottom: 24px; }
-  li, .experience-item, .project-card { break-inside: avoid; }
+  li, .experience-item { break-inside: avoid; }
 }
