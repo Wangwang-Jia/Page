@@ -1,3 +1,4 @@
+# Inactive upstream example. This targets another account, not this homepage.
 name: Update github myprofile
 
 on: 'page_build'

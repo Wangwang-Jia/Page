@@ -6,8 +6,8 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-title                    : "Jia Wangwang"
-description              : "PhD student at Nudt. "
+title                    : "Wangwang Jia (贾旺旺)"
+description              : "PhD student at NUDT working on class-incremental learning and multimodal continual instruction tuning."
 repository               : "Wangwang-Jia/Page"
 google_scholar_stats_use_cdn : true
 
@@ -21,8 +21,8 @@ baidu_site_verification  : code-ZxFK3f4pfb
 
 # Site Author
 author:
-  name             : "Jia Wangwang"
-  avatar           : "images/head_portrait.jpg"
+  name             : "Wangwang Jia"
+  avatar           : "assets/img/wangwang-jia.jpg"
   bio              : #"NUDT"
   location         : "Changsha"
   employer         :
@@ -65,6 +65,7 @@ include:
   - _pages
   - files
 exclude:
+  - _pages/includes
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
